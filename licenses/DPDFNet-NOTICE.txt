@@ -1,0 +1,12 @@
+DPDFNet third-party notice
+
+Project: DPDFNet
+Tested package version: 0.6.0
+Package author metadata: Daniel Rika
+Copyright: DPDFNet contributors; all rights remain with their respective holders.
+Project source: https://github.com/ceva-ip/DPDFNet
+License: Apache License 2.0
+
+The Python adapter uses the upstream StreamEnhancer API.
+Obtain the upstream package and ONNX weights separately.
+The Apache 2.0 license is included in DPDFNet-LICENSE.txt.

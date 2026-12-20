@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpdfnet-torch-cuda"
+version = "0.1.0"
+description = "Streaming DPDFNet 2 enhancement with PyTorch CUDA graphs and CPU fallback"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "licenses/*.txt"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "torch>=2.9", "torchaudio>=2.9", "dpdfnet==0.6.0", "onnx>=1.19", "onnxruntime>=1.22"]
+
+[project.urls]
+Source = "https://github.com/StudioBlackwhale/dpdfnet-torch-cuda"
+
+[tool.setuptools]
+packages = ["dpdfnet_torch_cuda"]
